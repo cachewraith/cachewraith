@@ -1,5 +1,5 @@
 # Somonor Hong
-**Backend Developer | PHP · Go · TypeScript · Java**
+**Backend Developer | PHP · Rust · TypeScript · Java**
 
 [LinkedIn](https://www.linkedin.com/in/somonor-hong-9b44902b0/) · [Email](mailto:somonorhong011@gmail.com) · [Portfolio](https://cachewraith.com/)
 
